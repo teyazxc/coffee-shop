@@ -1,0 +1,1 @@
+Kapehan ni J.A.I. is a coffee shop website designed to showcase the café's menu, products, and overall ambiance. It allows visitors to browse different drinks and food selections with their prices, view photos in the gallery, and find the shop's contact information and location. It also provides a simple way for customers to learn more about the café and what it offers.
